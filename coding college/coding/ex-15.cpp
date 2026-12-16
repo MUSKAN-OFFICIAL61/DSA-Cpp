@@ -1,0 +1,29 @@
+#include <iostream>
+using namespace std;
+class Animal {
+public:
+    void sound() {
+        cout << "Animals make sounds." << endl;
+    }
+};
+class Dog : public Animal {
+public:
+    void sound() {
+        cout << "Dog barks." << endl;
+    }
+};
+class Cat : public Animal {
+public:
+    void sound() {
+        cout << "Cat meows." << endl;
+    }
+};
+int main() {
+    Animal a;
+    Dog d;
+    Cat c;
+    a.sound();
+    d.sound();
+    c.sound();
+    return 0;
+}
